@@ -1,0 +1,13 @@
+<resources>
+    <color name="brand_primary">#0F172A</color>
+    <color name="brand_primary_dark">#0B1220</color>
+    <color name="brand_accent">#E11D48</color>
+    <color name="brand_accent_dark">#9F1239</color>
+    <color name="bg">#F7F7FB</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="text_primary">#0F172A</color>
+    <color name="text_secondary">#475569</color>
+    <color name="divider">#E2E8F0</color>
+    <color name="white">#FFFFFF</color>
+    <color name="placeholder">#CBD5E1</color>
+</resources>
